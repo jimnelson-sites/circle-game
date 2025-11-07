@@ -1,0 +1,19 @@
+*{box-sizing:border-box}body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;line-height:1.5;margin:0;background:#0f172a;color:#e2e8f0}
+.container{max-width:980px;margin:0 auto;padding:24px}
+header h1{margin:0 0 4px;font-size:clamp(22px,3vw,36px)}
+.tag{margin:0 0 16px;color:#94a3b8}
+.card{background:#111827;border:1px solid #1f2937;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 10px 20px rgba(0,0,0,.25)}
+.controls .row{display:grid;grid-template-columns:220px 1fr;gap:12px;align-items:center;margin:10px 0}
+.controls input{padding:10px;border-radius:12px;border:1px solid #334155;background:#0b1220;color:#e2e8f0}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+button{padding:10px 14px;border-radius:12px;border:1px solid #334155;background:#0b1220;color:#e2e8f0;cursor:pointer}
+button:disabled{opacity:.5;cursor:not-allowed}
+.status-line{display:flex;gap:16px;flex-wrap:wrap;margin:6px 0}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:800px){.layout{grid-template-columns:1fr} .controls .row{grid-template-columns:1fr}}
+.pill-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.pill-list li{background:#0b1220;border:1px solid #334155;border-radius:999px;padding:6px 10px;display:flex;align-items:center;gap:8px}
+.pill-list button{padding:4px 8px;border-radius:999px;font-size:12px}
+.pill-list .out{opacity:.4;text-decoration:line-through}
+.history{max-height:300px;overflow:auto;padding-left:18px}
+footer{opacity:.7;margin-top:8px;text-align:center}

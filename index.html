@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Circle Game Counter</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Circle Game Counter</h1>
+      <p class="tag">Count by steps, flip direction on “Switch”, crown a winner.</p>
+    </header>
+
+    <section class="controls card">
+      <div class="row">
+        <label>Step size</label>
+        <input id="step" type="number" value="5" min="1" />
+      </div>
+      <div class="row">
+        <label>Start number</label>
+        <input id="start" type="number" value="0" />
+      </div>
+      <div class="row">
+        <label>Target number (sit when you say it)</label>
+        <input id="target" type="number" value="100" />
+      </div>
+      <div class="row">
+        <label>Autoflip every N calls (0 = off)</label>
+        <input id="autoflip" type="number" value="0" min="0" />
+      </div>
+      <div class="row">
+        <label>Player names (comma‑separated)</label>
+        <input id="players" type="text" placeholder="Ava,Ben,Cal,Dee,..." />
+      </div>
+      <div class="buttons">
+        <button id="startBtn">Start</button>
+        <button id="callBtn" disabled>Call Next</button>
+        <button id="switchBtn" disabled>Switch</button>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </section>
+
+    <section class="status card">
+      <div class="status-line">
+        <div><strong>Current:</strong> <span id="current">—</span></div>
+        <div><strong>Direction:</strong> <span id="direction">Forward</span></div>
+        <div><strong>Calls:</strong> <span id="calls">0</span></div>
+      </div>
+      <div class="status-line">
+        <div><strong>Next up:</strong> <span id="nextPlayer">—</span></div>
+        <div><strong>Remaining:</strong> <span id="remainingCount">0</span></div>
+      </div>
+    </section>
+
+    <section class="layout">
+      <div class="card">
+        <h2>Elimination</h2>
+        <p>Whoever says the target number sits. Keep going until one player remains.</p>
+        <ul id="playerList" class="pill-list"></ul>
+      </div>
+
+      <div class="card">
+        <h2>History</h2>
+        <ol id="history" class="history"></ol>
+        <div class="buttons">
+          <button id="exportBtn">Export History (.txt)</button>
+          <button id="clearHistoryBtn">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Built for quick classroom play. No build tools, just static files.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
